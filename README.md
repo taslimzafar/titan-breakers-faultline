@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <strong><a href="https://taslimzafar.github.io/4/">▶ Play in your browser</a></strong>
+  <strong><a href="https://taslimzafar.github.io/titan-breakers-faultline/">▶ Play in your browser</a></strong>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/taslimzafar/4/raw/refs/heads/main/index.html">Download the offline game</a>
+  <a href="https://github.com/taslimzafar/titan-breakers-faultline/raw/refs/heads/main/index.html">Download the offline game</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#controls">Controls</a>
 </p>
 
-[![Red Maw in the hangar with Vesper Keep selected](home.jpg)](https://taslimzafar.github.io/4/)
+[![Red Maw in the hangar with Vesper Keep selected](home.jpg)](https://taslimzafar.github.io/titan-breakers-faultline/)
 
 The eclipse over Vesper Keep makes a perfect gunsight. Hold the avenue with paired siege shells, or take a side street and ram a rival through cover. Lose your gun arm mid-fight? Raise your shield, close in with the saw, and watch the replacement come together.
 
@@ -72,7 +72,7 @@ The six arenas are **Crucible Works**, **Cinder Caldera**, **Frost Citadel**, **
 
 ## Run offline or host your own copy
 
-Download [index.html](https://github.com/taslimzafar/4/raw/refs/heads/main/index.html) and open it in a WebGL-capable browser. The file includes Three.js, the game code, artwork, fonts, and Web Audio sound generation. The two JPEGs are README screenshots. Gameplay works without them.
+Download [index.html](https://github.com/taslimzafar/titan-breakers-faultline/raw/refs/heads/main/index.html) and open it in a WebGL-capable browser. The file includes Three.js, the game code, artwork, fonts, and Web Audio sound generation. The two JPEGs are README screenshots. Gameplay works without them.
 
 For static hosting, put `index.html` at the site root. No package installation, build command, or game server is required. If performance dips, select **Settings → Graphics → Low**.
 
